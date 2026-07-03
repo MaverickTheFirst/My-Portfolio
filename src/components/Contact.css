@@ -1,3 +1,19 @@
+#contact {
+  background: var(--bg-secondary);
+  position: relative;
+}
+
+#contact::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--neon-green), transparent);
+  box-shadow: 0 0 8px rgba(0, 255, 65, 0.2);
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
