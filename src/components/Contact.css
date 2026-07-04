@@ -163,6 +163,14 @@
   justify-content: center;
 }
 
+.form-submit:disabled {
+  cursor: not-allowed !important;
+  pointer-events: none;
+  opacity: 0.4;
+  box-shadow: none;
+  transform: none;
+}
+
 .form-status {
   font-family: var(--font-mono);
   text-align: center;
@@ -182,6 +190,13 @@
   color: var(--neon-red);
   background: rgba(255, 0, 64, 0.05);
   border: 1px solid rgba(255, 0, 64, 0.15);
+}
+
+.form-status.info {
+  color: var(--neon-cyan);
+  background: rgba(0, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.15);
+  text-shadow: 0 0 6px rgba(0, 255, 255, 0.3);
 }
 
 @media (max-width: 768px) {
