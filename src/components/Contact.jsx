@@ -53,20 +53,50 @@ const CONTACT_LINKS = [
 export default function Contact() {
   const [formData, setFormData] = useState({ name: '', email: '', message: '' });
   const [status, setStatus] = useState(null);
+  const [submitting, setSubmitting] = useState(false);
 
   const handleChange = (e) => {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name || !formData.email || !formData.message) {
       setStatus({ type: 'error', text: '[ERROR] All fields required.' });
       return;
     }
-    setStatus({ type: 'success', text: '[OK] Message transmitted successfully. 📡' });
-    setFormData({ name: '', email: '', message: '' });
-    setTimeout(() => setStatus(null), 5000);
+
+    setSubmitting(true);
+    setStatus({ type: 'info', text: '[SENDING] Transmitting encrypted message... 📡' });
+
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/deeptangshubanerjee@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Accept': 'application/json'
+        },
+        body: JSON.stringify({
+          name: formData.name,
+          email: formData.email,
+          message: formData.message
+        })
+      });
+
+      const data = await response.json();
+
+      if (response.ok && data.success === 'true') {
+        setStatus({ type: 'success', text: '[OK] Message transmitted successfully. ✓' });
+        setFormData({ name: '', email: '', message: '' });
+      } else {
+        throw new Error(data.message || 'Transmission failed.');
+      }
+    } catch (error) {
+      setStatus({ type: 'error', text: `[ERROR] Connection failed: ${error.message}` });
+    } finally {
+      setSubmitting(false);
+      setTimeout(() => setStatus(null), 6000);
+    }
   };
 
   return (
@@ -153,8 +183,8 @@ export default function Contact() {
                 />
               </div>
 
-              <button type="submit" className="btn btn-primary form-submit">
-                ./send_message.sh
+              <button type="submit" className="btn btn-primary form-submit" disabled={submitting}>
+                {submitting ? './transmitting.sh' : './send_message.sh'}
               </button>
 
               {status && (
