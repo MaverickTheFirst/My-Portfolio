@@ -11,6 +11,13 @@ const PROJECTS = [
     tags: ['Python', 'Networking', 'Cybersecurity'],
     github: 'https://github.com/MaverickTheFirst/Port-Vulnerability-Checker',
   },
+  {
+    title: 'My Portfolio',
+    description:
+      'A hacker-themed personal portfolio website with matrix rain animations, terminal-style UI, tilt cards, scramble text effects, and a fully functional contact form. Built from scratch with a custom design system.',
+    tags: ['React', 'JavaScript', 'CSS', 'Vite'],
+    github: 'https://github.com/MaverickTheFirst/My-Portfolio',
+  },
 ];
 
 function GithubIcon() {
