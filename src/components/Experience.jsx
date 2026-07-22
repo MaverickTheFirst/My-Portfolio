@@ -6,11 +6,25 @@ import './Experience.css';
 
 const EXPERIENCES = [
   {
+    date: 'February 2024 — July 2026',
+    title: 'Cybersecurity Technical Team Member',
+    subtitle: 'GeeksforGeeks KIIT Student Chapter',
+    description:
+      'Participated in CTF competitions, security research, technical workshops, and community events to promote cybersecurity awareness.',
+  },
+  {
     date: 'April 2026 — June 2026',
     title: 'Frontend & Cybersecurity Analyst Internship',
     subtitle: 'Ayudyog MetaspeQ',
     description:
       'Gained hands-on industry experience working on real-world projects. Applied technical skills in a professional environment, contributing to development and security initiatives.',
+  },
+  {
+    date: 'July 2026 — Present',
+    title: 'Cybersecurity Lead',
+    subtitle: 'GeeksforGeeks KIIT Student Chapter',
+    description:
+      'Leading the cybersecurity domain, orchestrating CTF events, hosting technical sessions, and mentoring student members in offensive and defensive security practices.',
   },
 ];
 
