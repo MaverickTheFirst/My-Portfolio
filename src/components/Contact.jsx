@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import TiltCard from './TiltCard';
 import TerminalHeader from './TerminalHeader';
-import ScrambleText from './ScrambleText';
+import TypewriterText from './TypewriterText';
 import './Contact.css';
 
 function EmailIcon() {
@@ -106,7 +106,7 @@ export default function Contact() {
           <TerminalHeader command="ssh deeptangshu@contact --secure" />
           <p className="section-label">// Establish Connection</p>
           <h2 className="section-title">
-            <ScrambleText text="Contact Me" tag="span" />
+            <TypewriterText text="Contact Me" tag="span" />
           </h2>
           <p className="section-subtitle">
             Have a question or want to work together? Initiate a secure connection.
@@ -116,7 +116,7 @@ export default function Contact() {
         <div className="contact-grid">
           <div className="contact-info reveal">
             <h3>
-              <ScrambleText text="Let's connect" tag="span" />
+              <TypewriterText text="Let's connect" tag="span" />
             </h3>
             <p>
               I&apos;m always open to discussing new projects, creative ideas, or opportunities

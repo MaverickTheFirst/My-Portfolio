@@ -3,20 +3,20 @@ import './BootScreen.css';
 
 const BOOT_LINES = [
   { text: 'BIOS v3.14.159 — Initializing system...', delay: 0, type: '' },
-  { text: '[OK] Loading kernel modules...', delay: 200, type: 'success' },
-  { text: '[OK] Mounting filesystem /dev/portfolio', delay: 400, type: 'success' },
-  { text: '[OK] Starting network daemon...', delay: 550, type: 'success' },
-  { text: '[WARN] Firewall detected — bypassing...', delay: 700, type: 'warning' },
-  { text: '[OK] Firewall bypassed ✓', delay: 900, type: 'success' },
-  { text: '[OK] Loading cybersecurity modules...', delay: 1050, type: 'success' },
-  { text: '[OK] Initializing neural network...', delay: 1200, type: 'cyan' },
-  { text: '[OK] Decrypting portfolio data...', delay: 1400, type: 'cyan' },
-  { text: '[OK] Establishing secure connection (TLS 1.3)', delay: 1600, type: 'success' },
-  { text: '> Scanning vulnerabilities... 0 found', delay: 1800, type: '' },
-  { text: '> System integrity verified ✓', delay: 2000, type: 'success' },
+  { text: '[OK] Loading kernel modules...', delay: 100, type: 'success' },
+  { text: '[OK] Mounting filesystem /dev/portfolio', delay: 200, type: 'success' },
+  { text: '[OK] Starting network daemon...', delay: 280, type: 'success' },
+  { text: '[WARN] Firewall detected — bypassing...', delay: 350, type: 'warning' },
+  { text: '[OK] Firewall bypassed ✓', delay: 450, type: 'success' },
+  { text: '[OK] Loading cybersecurity modules...', delay: 530, type: 'success' },
+  { text: '[OK] Initializing neural network...', delay: 600, type: 'cyan' },
+  { text: '[OK] Decrypting portfolio data...', delay: 700, type: 'cyan' },
+  { text: '[OK] Establishing secure connection (TLS 1.3)', delay: 800, type: 'success' },
+  { text: '> Scanning vulnerabilities... 0 found', delay: 900, type: '' },
+  { text: '> System integrity verified ✓', delay: 1000, type: 'success' },
 ];
 
-const HOLD_DURATION = 2000; // ms to fill the bar
+const HOLD_DURATION = 1200; // ms to fill the bar
 const FILL_INTERVAL = 16; // ~60fps updates
 
 export default function BootScreen({ onComplete }) {
@@ -44,7 +44,7 @@ export default function BootScreen({ onComplete }) {
     timers.push(
       setTimeout(() => {
         setPhase('holdPrompt');
-      }, 3000)
+      }, 1400)
     );
 
     return () => {

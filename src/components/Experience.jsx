@@ -1,6 +1,6 @@
 import TiltCard from './TiltCard';
 import TerminalHeader from './TerminalHeader';
-import ScrambleText from './ScrambleText';
+import TypewriterText from './TypewriterText';
 import './Timeline.css';
 import './Experience.css';
 
@@ -22,7 +22,7 @@ export default function Experience() {
           <TerminalHeader command="git log --oneline --graph" />
           <p className="section-label">// Professional Growth</p>
           <h2 className="section-title">
-            <ScrambleText text="Experience" tag="span" />
+            <TypewriterText text="Experience" tag="span" />
           </h2>
           <p className="section-subtitle">
             Hands-on industry experience and professional contributions.

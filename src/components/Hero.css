@@ -6,6 +6,7 @@
   position: relative;
   overflow: hidden;
   padding-top: 72px;
+  background: rgba(13, 13, 13, 0.4);
 }
 
 .hero-content {
