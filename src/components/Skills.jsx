@@ -1,6 +1,6 @@
 import TiltCard from './TiltCard';
 import TerminalHeader from './TerminalHeader';
-import ScrambleText from './ScrambleText';
+import TypewriterText from './TypewriterText';
 import './Skills.css';
 
 const SKILL_CATEGORIES = [
@@ -66,7 +66,7 @@ export default function Skills() {
           <TerminalHeader command="ls -la skills/" />
           <p className="section-label">// Threat Arsenal</p>
           <h2 className="section-title">
-            <ScrambleText text="Skills & Technologies" tag="span" />
+            <TypewriterText text="Skills & Technologies" tag="span" />
           </h2>
           <p className="section-subtitle">
             A diverse toolkit spanning programming, cybersecurity, frontend development, and development tools.

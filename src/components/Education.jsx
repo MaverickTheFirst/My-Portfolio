@@ -1,7 +1,8 @@
 import TiltCard from './TiltCard';
 import TerminalHeader from './TerminalHeader';
-import ScrambleText from './ScrambleText';
+import TypewriterText from './TypewriterText';
 import './Timeline.css';
+import './Education.css';
 
 const EDUCATION = [
   {
@@ -28,7 +29,7 @@ export default function Education() {
           <TerminalHeader command="cat /etc/academic_record" />
           <p className="section-label">// Academic Journey</p>
           <h2 className="section-title">
-            <ScrambleText text="Education" tag="span" />
+            <TypewriterText text="Education" tag="span" />
           </h2>
           <p className="section-subtitle">
             My academic foundation in science, technology, and computer science.

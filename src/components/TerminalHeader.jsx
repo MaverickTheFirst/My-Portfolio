@@ -36,7 +36,7 @@ export default function TerminalHeader({ command, section }) {
         clearInterval(interval);
         setIsTyping(false);
       }
-    }, 40);
+    }, 20);
 
     return () => clearInterval(interval);
   }, [isTyping, fullText]);

@@ -1,5 +1,9 @@
 /* ===== Skills Section – Row / Chip Layout ===== */
 
+#skills {
+  background: rgba(13, 13, 13, 0.5);
+}
+
 .skills-rows {
   display: flex;
   flex-direction: column;

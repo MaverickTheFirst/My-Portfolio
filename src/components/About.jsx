@@ -1,5 +1,5 @@
 import TerminalHeader from './TerminalHeader';
-import ScrambleText from './ScrambleText';
+import TypewriterText from './TypewriterText';
 import './About.css';
 
 export default function About() {
@@ -10,7 +10,7 @@ export default function About() {
           <TerminalHeader command="cat about.txt" />
           <p className="section-label">// Get To Know Me</p>
           <h2 className="section-title">
-            <ScrambleText text="About Me" tag="span" />
+            <TypewriterText text="About Me" tag="span" />
           </h2>
           <p className="section-subtitle">
             A passionate student at the intersection of cybersecurity and software development.
@@ -20,7 +20,7 @@ export default function About() {
         <div className="about-grid">
           <div className="about-text reveal">
             <h3>
-              <ScrambleText text="THE MIND BEHIND THE TERMINAL" tag="span" speed={30} />
+              <TypewriterText text="THE MIND BEHIND THE TERMINAL" tag="span" speed={30} />
             </h3>
             <p>
               Hi, I&apos;m <span className="about-highlight">Deeptangshu Banerjee</span>, a Computer Science

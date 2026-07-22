@@ -1,6 +1,6 @@
 import TiltCard from './TiltCard';
 import TerminalHeader from './TerminalHeader';
-import ScrambleText from './ScrambleText';
+import TypewriterText from './TypewriterText';
 import './Projects.css';
 
 const PROJECTS = [
@@ -36,7 +36,7 @@ export default function Projects() {
           <TerminalHeader command="./scan_projects --verbose" />
           <p className="section-label">// Deployed Exploits</p>
           <h2 className="section-title">
-            <ScrambleText text="Featured Projects" tag="span" />
+            <TypewriterText text="Featured Projects" tag="span" />
           </h2>
           <p className="section-subtitle">
             Projects that showcase my skills in cybersecurity, development, and problem-solving.

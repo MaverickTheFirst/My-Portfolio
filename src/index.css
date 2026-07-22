@@ -256,6 +256,10 @@ a, button, .btn, [role="button"], input[type="submit"], input[type="button"], se
   to { opacity: 1; }
 }
 
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
 @keyframes float {
   0%, 100% { transform: translateY(0); }
   50% { transform: translateY(-12px); }
