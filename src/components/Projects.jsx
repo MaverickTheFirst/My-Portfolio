@@ -5,18 +5,18 @@ import './Projects.css';
 
 const PROJECTS = [
   {
+    title: 'Argus — File Integrity Checker',
+    description:
+      'A zero-dependency Python file integrity monitor using chunked SHA-256 hashing to detect file, rename, symlink, and metadata changes. Features HMAC-SHA256-signed baselines, atomic writes, UTC audit logs, systemd timers, and works via CLI or an optional PySide6 GUI.',
+    tags: ['Python', 'CLI', 'PySide6', 'SHA-256', 'HMAC', 'Cybersecurity'],
+    github: 'https://github.com/MaverickTheFirst/Argus',
+  },
+  {
     title: 'Port Vulnerability Scanner',
     description:
       'A security tool that scans network ports to identify open services and potential vulnerabilities. Helps security professionals and system administrators assess network exposure and strengthen defenses.',
     tags: ['Python', 'Networking', 'Cybersecurity'],
     github: 'https://github.com/MaverickTheFirst/Port-Vulnerability-Checker',
-  },
-  {
-    title: 'My Portfolio',
-    description:
-      'A hacker-themed personal portfolio website with matrix rain animations, terminal-style UI, tilt cards, scramble text effects, and a fully functional contact form. Built from scratch with a custom design system.',
-    tags: ['React', 'JavaScript', 'CSS', 'Vite'],
-    github: 'https://github.com/MaverickTheFirst/My-Portfolio',
   },
 ];
 

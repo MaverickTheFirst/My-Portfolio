@@ -26,10 +26,12 @@ const COMMANDS = {
   ],
   'ls projects': () => [
     { text: 'drwxr-xr-x  deeptangshu  ./projects/', type: '' },
+    { text: '  📁 argus/', type: 'cyan' },
+    { text: '     └── Python | CLI | Optional PySide6 GUI | SHA-256 | HMAC | Cybersecurity', type: 'system' },
     { text: '  📁 port-vulnerability-scanner/', type: 'cyan' },
     { text: '     └── Python | Networking | Cybersecurity', type: 'system' },
     { text: '', type: '' },
-    { text: 'Total: 1 project(s) | More coming soon...', type: 'yellow' },
+    { text: 'Total: 2 project(s) | More coming soon...', type: 'yellow' },
   ],
   'cat about.txt': () => [
     { text: '--- about.txt ---', type: 'pink' },
