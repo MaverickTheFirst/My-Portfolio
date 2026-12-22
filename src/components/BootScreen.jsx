@@ -94,7 +94,7 @@ export default function BootScreen({ onComplete }) {
     // Reset back to holdPrompt after a moment
     setTimeout(() => {
       setPhase('holdPrompt');
-    }, 1500);
+    }, 900);
   }, [phase]);
 
   // Attach touch events for mobile
