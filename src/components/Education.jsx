@@ -6,18 +6,18 @@ import './Education.css';
 
 const EDUCATION = [
   {
-    date: '2008 — 2024',
-    title: 'Schooling',
-    subtitle: 'The Future Foundation School',
-    description:
-      'Completed primary and secondary education with a strong foundation in science, mathematics, and technology. Developed early interest in computers and programming.',
-  },
-  {
     date: '2024 — 2028',
     title: 'B.Tech in CSE',
     subtitle: 'Kalinga Institute of Industrial Technology (KIIT)',
     description:
       'Pursuing a Bachelor\'s degree in CSE. Lead of the GeeksforGeeks KIIT Student Chapter — Cybersecurity Department. Participating in CTFs, hackathons, and tech events.',
+  },
+  {
+    date: '2008 — 2024',
+    title: 'Schooling',
+    subtitle: 'The Future Foundation School',
+    description:
+      'Completed primary and secondary education with a strong foundation in science, mathematics, and technology. Developed early interest in computers and programming.',
   },
 ];
 
