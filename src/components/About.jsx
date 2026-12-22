@@ -28,7 +28,8 @@ export default function About() {
               a strong passion for technology, cybersecurity, and software development.
             </p>
             <p>
-              As the lead of the cybersecurity department of the{' '}
+              As the <span className="about-highlight">lead</span> of the{' '}
+              <span className="about-highlight">cybersecurity domain</span> of the{' '}
               <span className="about-highlight">GeeksforGeeks KIIT Student Chapter society</span>,
               I actively engage in security research, Capture The Flag (CTF) competitions, and
               hands-on learning experiences.
