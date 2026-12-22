@@ -17,7 +17,7 @@ const EDUCATION = [
     title: 'B.Tech in CSE',
     subtitle: 'Kalinga Institute of Industrial Technology (KIIT)',
     description:
-      'Pursuing a Bachelor\'s degree in CSE. Active member of the GeeksforGeeks KIIT Student Chapter — Cybersecurity Department. Participating in CTFs, hackathons, and tech events.',
+      'Pursuing a Bachelor\'s degree in CSE. Lead of the GeeksforGeeks KIIT Student Chapter — Cybersecurity Department. Participating in CTFs, hackathons, and tech events.',
   },
 ];
 
